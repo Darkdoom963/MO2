@@ -1,0 +1,60 @@
+check,item,limit_or_rhs,actual,violation,ok
+arc_bound,W1->S1 auto/base,96.0,0.0,0.0,True
+arc_bound,W1->S2 auto/base,113.0,0.0,0.0,True
+arc_bound,W1->S2 rail/quota,69.0,69.0,0.0,True
+arc_bound,W1->S2 rail/overflow,inf,0.0,0.0,True
+arc_bound,W1->S3 auto/base,60.0,60.0,0.0,True
+arc_bound,W1->S4 auto/base,127.0,0.0,0.0,True
+arc_bound,W1->S5 auto/base,53.0,0.0,0.0,True
+arc_bound,W1->S5 rail/quota,38.0,28.0,0.0,True
+arc_bound,W1->S5 rail/overflow,inf,0.0,0.0,True
+arc_bound,W2->S1 auto/base,78.0,0.0,0.0,True
+arc_bound,W2->S1 rail/quota,78.0,6.6000000000000085,0.0,True
+arc_bound,W2->S1 rail/overflow,inf,0.0,0.0,True
+arc_bound,W2->S2 auto/base,106.0,0.0,0.0,True
+arc_bound,W2->S2 rail/quota,76.0,5.3999999999999915,0.0,True
+arc_bound,W2->S2 rail/overflow,inf,0.0,0.0,True
+arc_bound,W2->S3 auto/base,75.0,0.0,0.0,True
+arc_bound,W2->S3 rail/quota,75.0,4.799999999999997,0.0,True
+arc_bound,W2->S3 rail/overflow,inf,0.0,0.0,True
+arc_bound,W2->S4 auto/base,70.0,55.0,0.0,True
+arc_bound,W2->S4 rail/quota,79.0,12.200000000000003,0.0,True
+arc_bound,W2->S4 rail/overflow,inf,0.0,0.0,True
+arc_bound,W2->S5 auto/base,106.0,0.0,0.0,True
+arc_bound,W2->S5 rail/quota,44.0,0.0,0.0,True
+arc_bound,W2->S5 rail/overflow,inf,0.0,0.0,True
+arc_bound,W3->S1 auto/base,128.0,38.8,0.0,True
+arc_bound,W3->S2 auto/base,55.0,0.0,0.0,True
+arc_bound,W3->S3 auto/base,87.0,0.0,0.0,True
+arc_bound,W3->S4 auto/base,53.0,0.0,0.0,True
+arc_bound,W3->S4 rail/quota,84.0,0.0,0.0,True
+arc_bound,W3->S4 rail/overflow,inf,0.0,0.0,True
+arc_bound,W3->S5 auto/base,68.0,0.0,0.0,True
+arc_bound,W3->S5 rail/quota,81.0,45.2,0.0,True
+arc_bound,W3->S5 rail/overflow,inf,0.0,0.0,True
+arc_bound,W4->S1 auto/base,112.0,19.39999999999999,0.0,True
+arc_bound,W4->S2 auto/base,104.0,0.0,0.0,True
+arc_bound,W4->S3 auto/base,61.0,0.0,0.0,True
+arc_bound,W4->S3 rail/quota,60.0,0.0,0.0,True
+arc_bound,W4->S3 rail/overflow,inf,0.0,0.0,True
+arc_bound,W4->S4 auto/base,99.0,0.0,0.0,True
+arc_bound,W4->S5 auto/base,115.0,0.0,0.0,True
+arc_bound,W4->S5 rail/quota,53.0,0.0,0.0,True
+arc_bound,W4->S5 rail/overflow,inf,0.0,0.0,True
+store_balance,S1,64.8,64.8,0.0,True
+store_balance,S2,74.39999999999999,74.39999999999999,0.0,True
+store_balance,S3,64.8,64.8,0.0,True
+store_balance,S4,67.2,67.2,0.0,True
+store_balance,S5,73.2,73.2,0.0,True
+supply,W1,157.0,157.0,0.0,True
+auto_cap,W1,102.0,60.0,0.0,True
+rail_cap,W1,118.0,97.0,0.0,True
+supply,W2,84.0,84.0,0.0,True
+auto_cap,W2,55.0,55.0,0.0,True
+rail_cap,W2,63.0,29.0,0.0,True
+supply,W3,84.0,84.0,0.0,True
+auto_cap,W3,55.0,38.8,0.0,True
+rail_cap,W3,63.0,45.2,0.0,True
+supply,W4,92.0,19.39999999999999,0.0,True
+auto_cap,W4,60.0,19.39999999999999,0.0,True
+rail_cap,W4,69.0,0.0,0.0,True

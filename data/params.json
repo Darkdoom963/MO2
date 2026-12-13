@@ -1,0 +1,13 @@
+{
+  "variant": 17,
+  "N": 30,
+  "Q": 0,
+  "Y": 26,
+  "seed": 10030,
+  "auto_rate_rub_tkm": 5.0,
+  "rail_fee_rub_t": 250.0,
+  "rail_rate_rub_tkm": 2.2,
+  "overflow_k": 1.4,
+  "road_factor": 1.25,
+  "rail_factor": 1.375
+}

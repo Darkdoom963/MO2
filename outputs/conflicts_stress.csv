@@ -1,0 +1,8 @@
+constraint,limit_t,effect_rub_per_t
+supply W1,78.5,99293.86
+supply W2,84.0,99101.39
+supply W3,84.0,98510.89
+supply W4,92.0,98504.19
+W1->S2 rail/quota cap,0.0,114.36999999999944
+rail_cap W3,63.0,105.60000000000582
+auto_cap W2,55.0,22.15000000000873

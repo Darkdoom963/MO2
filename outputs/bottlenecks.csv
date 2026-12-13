@@ -1,0 +1,5 @@
+type,constraint,usage_t,limit_t,saturated,saving_rub_per_t
+supply,supply W1,157.0,157.0,True,358.85
+supply,supply W2,84.0,84.0,True,119.14000000000004
+mode_cap,auto_cap W2,55.0,55.0,True,22.63000000000011
+arc_cap,W1->S5 rail/quota,38.0,38.0,True,7.2999999999999545

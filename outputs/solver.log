@@ -1,0 +1,205 @@
+
+===== [base] method=highs-ds presolve=True =====
+Running HiGHS 1.12.0 (git hash: 4f96ee8): Copyright (c) 2025 HiGHS under MIT licence terms
+LP has 17 rows; 42 cols; 126 nonzeros
+Coefficient ranges:
+  Matrix  [1e+00, 1e+00]
+  Cost    [2e+02, 2e+03]
+  Bound   [4e+01, 1e+02]
+  RHS     [5e+01, 2e+02]
+Presolving model
+17 rows, 42 cols, 126 nonzeros  0s
+Dependent equations search running on 5 equations with time limit of 1.00s
+Dependent equations search removed 0 rows and 0 nonzeros in 0.00s (limit = 1.00s)
+17 rows, 34 cols, 102 nonzeros  0s
+Presolve reductions: rows 17(-0); columns 34(-8); nonzeros 102(-24) 
+Solving the presolved LP
+Using EKK dual simplex solver - serial
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Pr: 5(287) 0s
+          8     1.4262332000e+05 Pr: 0(0) 0s
+
+Performed postsolve
+Solving the original LP from the solution after postsolve
+
+Model status        : Optimal
+Simplex   iterations: 8
+Objective value     :  1.4262332000e+05
+P-D objective error :  0.0000000000e+00
+HiGHS run time      :          0.03
+[base] status=0 (optimal); nit=8; time=0.0395s; fun=142623.32; msg=Optimization terminated successfully. (HiGHS Status 7: Optimal)
+
+===== [overload] method=highs-ds presolve=True =====
+Running HiGHS 1.12.0 (git hash: 4f96ee8): Copyright (c) 2025 HiGHS under MIT licence terms
+LP has 17 rows; 42 cols; 126 nonzeros
+Coefficient ranges:
+  Matrix  [1e+00, 1e+00]
+  Cost    [2e+02, 2e+03]
+  Bound   [3e+01, 1e+02]
+  RHS     [5e+01, 2e+02]
+Presolving model
+17 rows, 42 cols, 126 nonzeros  0s
+Dependent equations search running on 5 equations with time limit of 1.00s
+Dependent equations search removed 0 rows and 0 nonzeros in 0.00s (limit = 1.00s)
+17 rows, 35 cols, 105 nonzeros  0s
+Presolve reductions: rows 17(-0); columns 35(-7); nonzeros 105(-21) 
+Solving the presolved LP
+Using EKK dual simplex solver - serial
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Pr: 5(287) 0s
+          8     1.4482369500e+05 Pr: 0(0) 0s
+
+Performed postsolve
+Solving the original LP from the solution after postsolve
+
+Model status        : Optimal
+Simplex   iterations: 8
+Objective value     :  1.4482369500e+05
+P-D objective error :  0.0000000000e+00
+HiGHS run time      :          0.00
+[overload] status=0 (optimal); nit=8; time=0.0099s; fun=144823.695; msg=Optimization terminated successfully. (HiGHS Status 7: Optimal)
+
+===== [arc_failure] method=highs-ds presolve=True =====
+Running HiGHS 1.12.0 (git hash: 4f96ee8): Copyright (c) 2025 HiGHS under MIT licence terms
+LP has 17 rows; 42 cols; 126 nonzeros
+Coefficient ranges:
+  Matrix  [1e+00, 1e+00]
+  Cost    [2e+02, 2e+03]
+  Bound   [4e+01, 1e+02]
+  RHS     [5e+01, 2e+02]
+Presolving model
+17 rows, 40 cols, 120 nonzeros  0s
+Dependent equations search running on 5 equations with time limit of 1.00s
+Dependent equations search removed 0 rows and 0 nonzeros in 0.00s (limit = 1.00s)
+16 rows, 33 cols, 97 nonzeros  0s
+Presolve reductions: rows 16(-1); columns 33(-9); nonzeros 97(-29) 
+Solving the presolved LP
+Using EKK dual simplex solver - serial
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Pr: 5(287) 0s
+          9     1.5198637000e+05 Pr: 0(0) 0s
+
+Performed postsolve
+Solving the original LP from the solution after postsolve
+
+Model status        : Optimal
+Simplex   iterations: 9
+Objective value     :  1.5198637000e+05
+P-D objective error :  0.0000000000e+00
+HiGHS run time      :          0.00
+[arc_failure] status=0 (optimal); nit=9; time=0.0069s; fun=151986.37; msg=Optimization terminated successfully. (HiGHS Status 7: Optimal)
+
+===== [rail_terminal_down] method=highs-ds presolve=True =====
+Running HiGHS 1.12.0 (git hash: 4f96ee8): Copyright (c) 2025 HiGHS under MIT licence terms
+LP has 17 rows; 42 cols; 126 nonzeros
+Coefficient ranges:
+  Matrix  [1e+00, 1e+00]
+  Cost    [2e+02, 2e+03]
+  Bound   [4e+01, 1e+02]
+  RHS     [5e+01, 2e+02]
+Presolving model
+16 rows, 38 cols, 114 nonzeros  0s
+Dependent equations search running on 5 equations with time limit of 1.00s
+Dependent equations search removed 0 rows and 0 nonzeros in 0.00s (limit = 1.00s)
+15 rows, 31 cols, 88 nonzeros  0s
+Presolve reductions: rows 15(-2); columns 31(-11); nonzeros 88(-38) 
+Solving the presolved LP
+Using EKK dual simplex solver - serial
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Pr: 5(287) 0s
+         11     1.6851959000e+05 Pr: 0(0) 0s
+
+Performed postsolve
+Solving the original LP from the solution after postsolve
+
+Model status        : Optimal
+Simplex   iterations: 11
+Objective value     :  1.6851959000e+05
+P-D objective error :  8.6351219183e-17
+HiGHS run time      :          0.00
+[rail_terminal_down] status=0 (optimal); nit=11; time=0.0074s; fun=168519.59; msg=Optimization terminated successfully. (HiGHS Status 7: Optimal)
+
+===== [demand_up20] method=highs-ds presolve=True =====
+Running HiGHS 1.12.0 (git hash: 4f96ee8): Copyright (c) 2025 HiGHS under MIT licence terms
+LP has 17 rows; 42 cols; 126 nonzeros
+Coefficient ranges:
+  Matrix  [1e+00, 1e+00]
+  Cost    [2e+02, 2e+03]
+  Bound   [4e+01, 1e+02]
+  RHS     [6e+01, 2e+02]
+Presolving model
+17 rows, 42 cols, 126 nonzeros  0s
+Dependent equations search running on 5 equations with time limit of 1.00s
+Dependent equations search removed 0 rows and 0 nonzeros in 0.00s (limit = 1.00s)
+17 rows, 36 cols, 108 nonzeros  0s
+Presolve reductions: rows 17(-0); columns 36(-6); nonzeros 108(-18) 
+Solving the presolved LP
+Using EKK dual simplex solver - serial
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Pr: 5(344.4) 0s
+         12     1.8619773400e+05 Pr: 0(0) 0s
+
+Performed postsolve
+Solving the original LP from the solution after postsolve
+
+Model status        : Optimal
+Simplex   iterations: 12
+Objective value     :  1.8619773400e+05
+P-D objective error :  0.0000000000e+00
+HiGHS run time      :          0.00
+[demand_up20] status=0 (optimal); nit=12; time=0.0075s; fun=186197.734; msg=Optimization terminated successfully. (HiGHS Status 7: Optimal)
+
+===== [stress] method=highs-ds presolve=True =====
+Running HiGHS 1.12.0 (git hash: 4f96ee8): Copyright (c) 2025 HiGHS under MIT licence terms
+LP has 17 rows; 42 cols; 126 nonzeros
+Coefficient ranges:
+  Matrix  [1e+00, 1e+00]
+  Cost    [2e+02, 2e+03]
+  Bound   [4e+01, 1e+02]
+  RHS     [6e+01, 1e+02]
+Presolving model
+16 rows, 40 cols, 118 nonzeros  0s
+Dependent equations search running on 5 equations with time limit of 1.00s
+Dependent equations search removed 0 rows and 0 nonzeros in 0.00s (limit = 1.00s)
+16 rows, 34 cols, 100 nonzeros  0s
+Presolve reductions: rows 16(-1); columns 34(-8); nonzeros 100(-26) 
+Solving the presolved LP
+Using EKK dual simplex solver - serial
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Pr: 5(344.4) 0s
+         14     2.4123167815e+05 0s
+Model status        : Infeasible
+Simplex   iterations: 14
+Objective value     :  2.4123051900e+05
+HiGHS run time      :          0.00
+[stress] status=2 (infeasible); nit=14; time=0.0083s; fun=None; msg=The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)
+
+===== [stress [elastic]] method=highs-ds presolve=True =====
+Running HiGHS 1.12.0 (git hash: 4f96ee8): Copyright (c) 2025 HiGHS under MIT licence terms
+LP has 17 rows; 47 cols; 131 nonzeros
+Coefficient ranges:
+  Matrix  [1e+00, 1e+00]
+  Cost    [2e+02, 1e+05]
+  Bound   [4e+01, 1e+02]
+  RHS     [6e+01, 1e+02]
+Presolving model
+16 rows, 45 cols, 123 nonzeros  0s
+Dependent equations search running on 5 equations with time limit of 1.00s
+Dependent equations search removed 0 rows and 0 nonzeros in 0.00s (limit = 1.00s)
+16 rows, 39 cols, 105 nonzeros  0s
+Presolve reductions: rows 16(-1); columns 39(-8); nonzeros 105(-26) 
+Solving the presolved LP
+Using EKK dual simplex solver - serial
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Pr: 5(344.4) 0s
+         15     8.2240524000e+05 Pr: 0(0) 0s
+
+Performed postsolve
+Solving the original LP from the solution after postsolve
+
+Model status        : Optimal
+Simplex   iterations: 15
+Objective value     :  8.2240524000e+05
+P-D objective error :  4.9544112666e-16
+HiGHS run time      :          0.00
+[stress [elastic]] status=0 (optimal); nit=15; time=0.0076s; fun=822405.2399999992; msg=Optimization terminated successfully. (HiGHS Status 7: Optimal)
